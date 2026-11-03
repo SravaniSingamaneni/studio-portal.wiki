@@ -14,65 +14,6 @@ The architecture is designed to support scalability, maintainability, and future
 
 ## **Architecture Diagram**
 
-                    +------------------+
-                    |     Customer     |
-                    +------------------+
-                             |
-                             v
-            +----------------------------------+
-            |      AaDvi Studio Portal         |
-            |        Angular Application       |
-            +----------------------------------+
-                             |
-                             v
-            +----------------------------------+
-            |         GitHub Repository        |
-            |                                  |
-            |  Source Code                     |
-            |  Feature Branches                |
-            |  Pull Requests                   |
-            +----------------------------------+
-                             |
-                             v
-            +----------------------------------+
-            |      Azure DevOps Pipeline       |
-            +----------------------------------+
-                             |
-        +---------+----------+----------+---------+
-        |         |          |          |         |
-        v         v          v          v         v
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/2d2918cf-3786-45ea-b4f1-849242243784" />
 
- +------------+ +------------+ +-----------+ +-----------+
- | Build      | | Unit       | | ESLint    | | Docker    |
- | Validation | | Testing    | | Validation| | Build     |
- +------------+ +------------+ +-----------+ +-----------+
-                             |
-                             v
-                 +----------------------+
-                 | Artifact Publishing  |
-                 +----------------------+
-                             |
-                             v
-                     +--------------+
-                     | DEV          |
-                     +--------------+
-                             |
-                             v
-                     +--------------+
-                     | QA           |
-                     +--------------+
-                             |
-                             v
-                     +--------------+
-                     | STAGING      |
-                     +--------------+
-                             |
-                             v
-                     +--------------+
-                     | PROD         |
-                     +--------------+
-                             |
-                             v
-                  +--------------------+
-                  | Vercel Hosting     |
-                  +--------------------+
+***
