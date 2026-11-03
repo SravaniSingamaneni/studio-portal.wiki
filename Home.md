@@ -24,9 +24,8 @@ The Home Page serves as the primary entry point of the application. It introduce
 
 **Screenshot**
  
-<img width="1906" height="1080" alt="image" src="https://github.com/user-attachments/assets/17bc488f-1f87-4c53-8f14-539323d72f46" />
-
-<img width="1900" height="1079" alt="image" src="https://github.com/user-attachments/assets/dfeab822-b6cb-4ccb-bd62-d2f5e1e1ce96" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/17bc488f-1f87-4c53-8f14-539323d72f46" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/dfeab822-b6cb-4ccb-bd62-d2f5e1e1ce96" />
 
 **Key Capabilities**
 
@@ -47,9 +46,8 @@ The About Us page provides information about AaDvi Studio, its mission, vision, 
 
 **Screenshot**
 
-<img width="1902" height="1075" alt="image" src="https://github.com/user-attachments/assets/041668fc-e499-42be-aee2-db54e08f6444" />
-
-<img width="1902" height="1073" alt="image" src="https://github.com/user-attachments/assets/b49c4c6f-4ef8-4547-8a5a-b7a072d0c650" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/041668fc-e499-42be-aee2-db54e08f6444" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/b49c4c6f-4ef8-4547-8a5a-b7a072d0c650" />
 
 **Key Capabilities**
 
@@ -68,9 +66,8 @@ The Services page allows customers to explore available event planning services 
 
 **Screenshot**
 
-<img width="1907" height="1078" alt="image" src="https://github.com/user-attachments/assets/0ddae2a3-3764-4c0e-a28e-fd42471a1446" />
-
-<img width="1907" height="1082" alt="image" src="https://github.com/user-attachments/assets/c227d83a-3e10-42b1-b0e2-bd0076f329f4" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/0ddae2a3-3764-4c0e-a28e-fd42471a1446" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/c227d83a-3e10-42b1-b0e2-bd0076f329f4" />
 
 **Key Capabilities**
 
@@ -90,11 +87,10 @@ The Budget Estimation feature helps customers calculate the approximate cost of 
 
 **Screenshot**
 
-<img width="1902" height="1070" alt="image" src="https://github.com/user-attachments/assets/9f2fddae-b1ce-4454-99ce-13bddb2a5d63" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/9f2fddae-b1ce-4454-99ce-13bddb2a5d63" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/69d39f0b-f1d4-442c-9db0-546198b18775" />
 
-<img width="1907" height="1032" alt="image" src="https://github.com/user-attachments/assets/69d39f0b-f1d4-442c-9db0-546198b18775" />
-
-<img width="1901" height="1019" alt="image" src="https://github.com/user-attachments/assets/7d6cface-16f3-42da-a0b1-29d0d8e9d916" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/7d6cface-16f3-42da-a0b1-29d0d8e9d916" />
 
 **Key Capabilities**
 
@@ -114,9 +110,8 @@ The Contact Us page allows customers to submit event inquiries, service requests
 
 **Screenshot**
 
-<img width="1907" height="1083" alt="image" src="https://github.com/user-attachments/assets/28d9a4da-b371-4924-aee5-ce46f468328b" />
-
-<img width="1901" height="1081" alt="image" src="https://github.com/user-attachments/assets/e4916994-ae58-4cb9-8083-f23029b54499" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/28d9a4da-b371-4924-aee5-ce46f468328b" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/e4916994-ae58-4cb9-8083-f23029b54499" />
 
 **Key Capabilities**
 
@@ -136,9 +131,8 @@ The Gift Shop enables customers to browse and search customized gifts, return gi
 
 **Screenshot**
 
-<img width="1900" height="1077" alt="image" src="https://github.com/user-attachments/assets/b660215f-5c0d-4446-89d0-5958d3242945" />
-
-<img width="1907" height="1081" alt="image" src="https://github.com/user-attachments/assets/0ff5afdd-5c25-4cf8-8e5d-abdc21bc3ab8" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/b660215f-5c0d-4446-89d0-5958d3242945" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/0ff5afdd-5c25-4cf8-8e5d-abdc21bc3ab8" />
 
 **Key Capabilities**
 
@@ -158,7 +152,7 @@ The Shopping Cart allows customers to manage product selections before placing a
 
 **Screenshot**
 
-<img width="1900" height="1074" alt="image" src="https://github.com/user-attachments/assets/1e75c36d-7104-46d2-920f-ea8893f499fd" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/1e75c36d-7104-46d2-920f-ea8893f499fd" />
 
 **Key Capabilities**
 
@@ -180,11 +174,11 @@ The authentication module provides secure account creation and customer sign-in 
 
 **Sign up**
 
-<img width="1903" height="1083" alt="image" src="https://github.com/user-attachments/assets/f80c4fb8-f527-42cc-b271-09e3ac27b572" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/f80c4fb8-f527-42cc-b271-09e3ac27b572" />
 
 **Sign In**
 
-<img width="1906" height="1076" alt="image" src="https://github.com/user-attachments/assets/42373b0b-f236-4afc-b490-16da3b30fe1c" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/42373b0b-f236-4afc-b490-16da3b30fe1c" />
 
 **Key Capabilities**
 
@@ -225,22 +219,6 @@ The authentication module provides secure account creation and customer sign-in 
 ### **Hosting**
 
 * Vercel
-***
-# **Architecture Overview**
-
-<img width="1024" height="1536" alt="Flowchart" src="https://github.com/user-attachments/assets/feecefe2-1a8c-4b08-a3d2-55ac2b8e8745" />
-
-***
-
-## **Project Documentation**
-
-* Agile Planning
-* Azure Boards Setup
-* CI/CD Pipeline Implementation
-* Docker Implementation
-* Branching Strategy
-* Quality Assurance
-* Troubleshooting Guide
 
 ***
 
@@ -258,6 +236,7 @@ The authentication module provides secure account creation and customer sign-in 
 * DEV Environment Setup
 * QA Environment Setup
 * STAGING Environment Setup
+* PROD Environment Setup
 
 ### **In Progress**
 
