@@ -69,7 +69,7 @@ The pipeline installs required application dependencies.
 
 **Activity**
 
-ng install
+`ng install`
 
 **Purpose**
 
@@ -83,7 +83,7 @@ The pipeline automatically executes Angular unit tests.
 
 **Activity**
 
-ng test
+`ng test`
 
 **Purpose**
 
@@ -97,7 +97,7 @@ Static code analysis is executed as part of the build process.
 
 **Activity**
 
-ng lint
+`ng lint`
 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/317a4bb5-6251-4af3-866c-55f56459eefb" />
 
@@ -113,7 +113,7 @@ Application source code is compiled and validated.
 
 **Activity**
 
-ng build
+`ng build`
 
 <img width="700" height="200" alt="image" src="https://github.com/user-attachments/assets/bff4eea1-2c50-4adb-8bdc-12e391d01f88" />
 
