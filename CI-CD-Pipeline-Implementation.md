@@ -115,7 +115,7 @@ Application source code is compiled and validated.
 
 ng build
 
-<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/bff4eea1-2c50-4adb-8bdc-12e391d01f88" />
+<img width="700" height="200" alt="image" src="https://github.com/user-attachments/assets/bff4eea1-2c50-4adb-8bdc-12e391d01f88" />
 
 **Purpose**
 
